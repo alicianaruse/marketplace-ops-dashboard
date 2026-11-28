@@ -1,0 +1,12 @@
+{
+  "name": "marketplace-ops-dashboard",
+  "version": "1.0.0",
+  "description": "Static ops dashboard for a fictional voice productions marketplace. All data is fictional.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "data": "python3 scripts/generate_data.py",
+    "test": "node tests/test_metrics.js",
+    "serve": "python3 -m http.server 8000"
+  }
+}
